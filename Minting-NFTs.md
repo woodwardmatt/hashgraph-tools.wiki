@@ -8,3 +8,4 @@ The following will be required:
   - [VS Code](https://code.visualstudio.com/Download)
   - [WSL (Windows Subsystem Linux) ](https://docs.microsoft.com/en-us/windows/wsl/install)
   - [Windows Terminal) ](https://aka.ms/terminal)
+  - [Git](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)

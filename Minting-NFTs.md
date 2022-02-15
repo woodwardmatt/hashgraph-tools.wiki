@@ -14,3 +14,4 @@ The following will be required:
 
 ## Reference: 
 - [Proposed NFT Schema](https://docs.google.com/document/d/1-MrvdwC2QAUhebzGGHAukR4E8l2eiBtyE9COeeIoL0Q/edit?usp=sharing)
+- [Mime-Types Reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types)

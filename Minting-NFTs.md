@@ -11,3 +11,6 @@ The following will be required:
   - [Windows Terminal) ](https://aka.ms/terminal)
   - [Git](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)
   - [NodeJS](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) || [Alternative Install Article](https://simplernerd.com/install-node-npm-wsl2/)
+
+## Reference: 
+- [Proposed NFT Schema](https://docs.google.com/document/d/1-MrvdwC2QAUhebzGGHAukR4E8l2eiBtyE9COeeIoL0Q/edit?usp=sharing)

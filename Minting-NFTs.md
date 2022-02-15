@@ -9,4 +9,4 @@ The following will be required:
   - [WSL (Windows Subsystem Linux) ](https://docs.microsoft.com/en-us/windows/wsl/install)
   - [Windows Terminal) ](https://aka.ms/terminal)
   - [Git](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)
-  - [NodeJS](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl)
+  - [NodeJS](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) || [Alternative Install Article](https://simplernerd.com/install-node-npm-wsl2/)

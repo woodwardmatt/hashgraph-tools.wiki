@@ -7,6 +7,7 @@ The following will be required:
 - This code runs under Node JS so a few recommendations on software can be found below (assuming a Windows Operating System is in use): 
   - [VS Code](https://code.visualstudio.com/Download)
   - [WSL (Windows Subsystem Linux) ](https://docs.microsoft.com/en-us/windows/wsl/install)
+  - [WSL - Remote Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
   - [Windows Terminal) ](https://aka.ms/terminal)
   - [Git](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)
   - [NodeJS](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) || [Alternative Install Article](https://simplernerd.com/install-node-npm-wsl2/)

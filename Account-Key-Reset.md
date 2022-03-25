@@ -10,7 +10,7 @@ The following will be required:
 To use the Account Key Reset: 
 - Update the package.json file (at line 12) to call the account_key_reset.js file: `"start": "node account_key_reset.js"`
 - Update the .env file with the operator (and account) ID and keys (make sure you remove these after executing the code and do not leave them sat in the file).
-- From the root of the project, on the command line / terminal, run `npm start`
+- From the root of the project, on the command line / terminal, run `npm start` - the new keys and mnemonic phrase will be written to the console only, and not stored anywhere.
 - **Important** - Store the regenerated keys / phrase safely, and remove the original id's and keys from the .env file.
 
 ## Notes

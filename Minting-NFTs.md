@@ -12,6 +12,9 @@ The following will be required:
   - [Git](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)
   - [NodeJS](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) || [Alternative Install Article](https://simplernerd.com/install-node-npm-wsl2/)
 
+## Getting Started
+The following YouTube video playlist has been created to support walking you through these scripts: https://www.youtube.com/playlist?list=PL0P3qsr1eNTfrWrm7atE1QYsUBZBUNwZZ
+
 ## Reference: 
 - [Proposed NFT Schema](https://docs.google.com/document/d/1-MrvdwC2QAUhebzGGHAukR4E8l2eiBtyE9COeeIoL0Q/edit?usp=sharing)
 - [Mime-Types Reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types)

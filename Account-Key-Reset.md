@@ -6,6 +6,13 @@ The following will be required:
 - You will need the account details of the account to update (account ID and private key) - *update the .env file with this info*
 - This code runs under Node JS (and has the "npm start" script command already configured)
 
+## Getting Started
+To use the Account Key Reset: 
+- Update the package.json file (at line 12) to call the account_key_reset.js file: `"start": "node account_key_reset.js"`
+- Update the .env file with the operator (and account) ID and keys (make sure you remove these after executing the code and do not leave them sat in the file).
+- From the root of the project, on the command line / terminal, run `npm start`
+- **Important** - Store the regenerated keys / phrase safely, and remove the original id's and keys from the .env file.
+
 ## Notes
 The following are worth noting:
 - This process requires the update transaction to be signed by both the operator account and the account being updated.

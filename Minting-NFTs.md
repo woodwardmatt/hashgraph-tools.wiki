@@ -1,9 +1,9 @@
-This transaction has been created to mint NFT's under a parent token ID. You can use this to create a collection of totally unique 1/1 NFTs, generate a supply (i.e. copies) of a design within a collection.
+This transaction has been created to mint NFT's under a parent token ID. You can use this to create a collection of totally unique 1/1 NFTs, or generate a supply (i.e. copies) of a design within a collection.
 
 ## Requirements
 The following will be required:
 - You will need a (minimum) of one account to pay for the transactions (account ID and private key) and to be the treasurer (i.e. custodian) of the NFTs you mint - *update the .env file with this info*
-- You will need the an API key from [NFT.Storage](https://nft.storage/#getting-started) to store your NFT assets (media & metadata) on IPFS.
+- You will need the an API key from [Pinata](https://app.pinata.cloud/register) to store your NFT assets (media & metadata) on IPFS.
 - This code runs under Node JS so a few recommendations on software can be found below (assuming a Windows Operating System is in use): 
   - [VS Code](https://code.visualstudio.com/Download)
   - [WSL (Windows Subsystem Linux) ](https://docs.microsoft.com/en-us/windows/wsl/install)
